@@ -1,10 +1,13 @@
-# Virtual environments
+#virtual environments
 .venv/
 venv/
 
-# Python cache
+# python cache
 __pycache__/
 *.pyc
 
-# Sensitive environment variables
+# env vars
 .env
+
+#chess profiles and games database
+chess.db
